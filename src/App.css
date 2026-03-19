@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: white;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 16px;
+  border: none;
+  background: #e50914;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #ff1e2d;
+}
+
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background: #1c1c1c;
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.movie-card h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+}
+
+.movie-card p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.movie-detail {
+  padding: 40px;
+  color: white;
+  text-align: center;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: white;
+  background: red;
+  padding: 8px 16px;
+  border-radius: 6px;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.movie-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.movie-poster {
+  width: 280px;
+  border-radius: 10px;
+}
+
+.movie-info {
+  text-align: left;
+  max-width: 500px;
+}
+
+.movie-info h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.movie-info p {
+  margin: 6px 0;
+}
+
+.plot {
+  margin-top: 15px;
+  line-height: 1.6;
+}
